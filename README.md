@@ -1,5 +1,9 @@
 # Multi-UAV MPC simulation
 
+![Five UAVs tracking a target between city blocks: overhead view with each UAV's camera field of view, the combined LiDAR occupancy map, per-UAV state and solve times, and the five onboard camera panels](docs/images/mission-preview.jpg)
+
+*A frame from a five-UAV `mpc` mission recorded with `--record-video`.*
+
 Teams of UAVs track a moving target through obstacles using ROS 2 Jazzy and
 native Gazebo Harmonic multicopters in Docker. The default three-UAV scenario
 uses a 1000 × 1000 m field and a 30 m flight altitude. Vehicle physics runs in 3D;
